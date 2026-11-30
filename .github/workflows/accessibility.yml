@@ -1,0 +1,38 @@
+name: Accessibility
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  accessibility:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write # uploading SARIF
+    env:
+      CORA_TOKEN: ${{ secrets.CORA_TOKEN }} # empty in a run that gets no secrets
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - run: npm ci
+      # The config's dev server, as on a laptop: a production build renders the React-generated ids
+      # that some baseline entries name elements by differently, so it would read those issues as new.
+      - run: npx cora scan
+        if: env.CORA_TOKEN != ''
+      - run: echo "::notice::No CORA_TOKEN reached this run, so the accessibility scan was skipped."
+        if: env.CORA_TOKEN == ''
+      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        if: ${{ !cancelled() && env.CORA_TOKEN != '' }}
+        with:
+          sarif_file: .cora/report/results.sarif
+          category: accessibility
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() && env.CORA_TOKEN != '' }}
+        with:
+          name: accessibility-report
+          path: .cora/report/
+          include-hidden-files: true # .cora/ is hidden, which the upload skips by default
