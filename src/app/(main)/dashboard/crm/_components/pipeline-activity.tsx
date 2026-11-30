@@ -20,9 +20,13 @@ const axisMonthFormatter = new Intl.DateTimeFormat("en-US", { month: "short" });
 const tooltipMonthFormatter = new Intl.DateTimeFormat("en-US", { month: "short", year: "2-digit" });
 
 function getRollingMonthData(values: readonly number[]) {
+  // Count back from the 1st: on the 29th to 31st, setMonth would roll short months over and repeat a label.
+  const currentMonth = new Date();
+  currentMonth.setDate(1);
+
   return values.map((qualified, index) => {
-    const date = new Date();
-    date.setMonth(date.getMonth() - (values.length - 1 - index));
+    const date = new Date(currentMonth);
+    date.setMonth(currentMonth.getMonth() - (values.length - 1 - index));
 
     return {
       date: date.toISOString(),
