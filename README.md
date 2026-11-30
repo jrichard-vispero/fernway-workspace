@@ -40,6 +40,20 @@ npm start
 
 `/` opens the overview at `/dashboard/default`. The sign-in page is `/auth/login`.
 
+## Accessibility checks
+
+The app is set up with CORA, which needs a CORA account (`npx cora auth login`):
+
+```bash
+npx cora scan
+```
+
+It starts the dev server, crawls the app from `/`, and compares what it finds with `cora.baseline.json`, which accepts the issues the app has today. It fails only on new ones, and points each issue at its source line where it can. `cora.config.ts` holds its settings.
+
+The Accessibility workflow runs the same scan, on the dev server too, for every push to `main` and every pull request, with a CI token in the `CORA_TOKEN` secret. It annotates new issues on the pull request, uploads every issue to code scanning, and keeps the report as the `accessibility-report` artifact, which `npx cora report show accessibility-report.zip` opens.
+
+Claude Code and Codex get CORA's tools, skills and fixer from the project's `.claude/`, `.mcp.json`, `.agents/` and `.codex/`.
+
 ## Pages
 
 | Page | Path |
