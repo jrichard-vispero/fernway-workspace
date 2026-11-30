@@ -33,6 +33,7 @@ Available commands:
 
 ```bash
 npm run build
+npm test
 npm run lint
 npm run format
 npm run check
@@ -40,7 +41,7 @@ npm run check:fix
 npm run generate:presets
 ```
 
-There is currently no automated test command. Run build, lint, check, or other validation commands only when the user explicitly requests that validation.
+`npm test` runs the unit and component tests once with Vitest, React Testing Library and jsdom; `npm run test:watch` reruns them on change. Tests sit beside the code they cover as `*.test.ts` or `*.test.tsx`. Run build, lint, check, or other validation commands only when the user explicitly requests that validation.
 
 ## Co-location-based structure
 

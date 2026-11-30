@@ -25,6 +25,12 @@ npm ci
 npm run dev        # http://localhost:3000
 ```
 
+To run the tests (Vitest with React Testing Library and jsdom):
+
+```bash
+npm test
+```
+
 For a production build:
 
 ```bash
