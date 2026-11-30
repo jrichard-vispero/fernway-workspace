@@ -1,8 +1,10 @@
+import { useState } from "react";
+
 import { RestrictToVerticalAxis } from "@dnd-kit/abstract/modifiers";
 import { DragDropProvider, type DragEndEvent } from "@dnd-kit/react";
 import { isSortable, useSortable } from "@dnd-kit/react/sortable";
 import { cn } from "cn";
-import { GripVertical, Plus, Trash2 } from "lucide-react";
+import { GripVertical, PackagePlus, Plus, Trash2 } from "lucide-react";
 import type { UseFormRegister } from "react-hook-form";
 import { useFieldArray, useFormContext, useWatch } from "react-hook-form";
 
@@ -10,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { formatCurrency } from "@/lib/utils";
 
-import { getLineAmount, type InvoiceFormValues, type InvoiceLineItem } from "./data";
+import { getLineAmount, type InvoiceFormValues, type InvoiceLineItem, invoiceCatalogItems } from "./data";
 
 export function InvoiceItems() {
   const { control, register } = useFormContext<InvoiceFormValues>();
@@ -20,6 +22,7 @@ export function InvoiceItems() {
     keyName: "fieldKey",
   });
   const items = useWatch({ control, name: "items" }) ?? [];
+  const [catalogIndex, setCatalogIndex] = useState("0");
   function handleDragEnd(event: DragEndEvent) {
     const { source } = event.operation;
 
@@ -34,14 +37,38 @@ export function InvoiceItems() {
     append({ id: `item-${Date.now()}`, description: "", quantity: 1, unitPrice: 0 });
   }
 
+  function handleAddCatalogItem() {
+    const catalogItem = invoiceCatalogItems[Number(catalogIndex)];
+
+    if (catalogItem) {
+      append({ id: `item-${Date.now()}`, quantity: 1, ...catalogItem });
+    }
+  }
+
   return (
     <section className="flex flex-col gap-4">
       <div className="flex items-center justify-between gap-3">
         <h2 className="font-medium tracking-tight">Invoice Items</h2>
-        <Button type="button" variant="ghost" size="sm" onClick={handleAddItem}>
-          <Plus data-icon="inline-start" />
-          Add Item
-        </Button>
+        <div className="flex items-center gap-2">
+          <select
+            className="border-input h-7 rounded-md border bg-transparent px-2 text-sm"
+            value={catalogIndex}
+            onChange={(event) => setCatalogIndex(event.target.value)}
+          >
+            {invoiceCatalogItems.map((catalogItem, index) => (
+              <option key={catalogItem.description} value={String(index)}>
+                {catalogItem.description}
+              </option>
+            ))}
+          </select>
+          <Button type="button" variant="outline" size="icon-sm" onClick={handleAddCatalogItem}>
+            <PackagePlus />
+          </Button>
+          <Button type="button" variant="ghost" size="sm" onClick={handleAddItem}>
+            <Plus data-icon="inline-start" />
+            Add Item
+          </Button>
+        </div>
       </div>
 
       <div className="flex flex-col gap-2">
