@@ -100,6 +100,14 @@ export const defaultInvoiceValues: InvoiceFormValues = {
   ],
 };
 
+export const invoiceCatalogItems: Omit<InvoiceLineItem, "id" | "quantity">[] = [
+  { description: "Ceramic planters, pallet of 120", unitPrice: 3500 },
+  { description: "Everyday totes, case of 50", unitPrice: 750 },
+  { description: "Linen overshirts, case of 24", unitPrice: 1150 },
+  { description: "Spring display fixtures", unitPrice: 400 },
+  { description: "LTL freight, per pallet", unitPrice: 285 },
+];
+
 export const invoiceTaxOptions: InvoiceTaxOption[] = [
   {
     id: "tx-sales",
