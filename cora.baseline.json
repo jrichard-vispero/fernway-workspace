@@ -1,0 +1,4165 @@
+{
+  "format": "cora-baseline",
+  "version": 1,
+  "fingerprintVersion": 1,
+  "entries": [
+    {
+      "kind": "page",
+      "rule": "axe/aria-allowed-attr",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "1e7c3de453de3105c9f87fd114019126",
+        "file": "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/columns.tsx",
+        "openingTag": "<div className=\"flex w-full justify-end\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0bed104dc24a202c313f2a22855d9774",
+            "path": [],
+            "selector": "#radix-_R_eqlt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "2cc27dfc085100d14574599d9e23defb",
+            "path": [],
+            "selector": "#radix-_R_f2lt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6c6e9b71f388f377021a8a8760e4a117",
+            "path": [],
+            "selector": "#radix-_R_eelt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6fa0b7383d5c69d56a79cffdf66ae1bf",
+            "path": [],
+            "selector": "#radix-_R_eilt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7fa57d29f4afb2ccc6dfdd30061d98fc",
+            "path": [],
+            "selector": "#radix-_R_eult5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "86da45b0bf68cba3253c7fbf5430a067",
+            "path": [],
+            "selector": "#radix-_R_emlt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8a5640ac37192b1fc39f73e06859e67b",
+            "path": [],
+            "selector": "#radix-_R_f6lt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9d71b09691e38b2c3dfd1ffc8207a28d",
+            "path": [],
+            "selector": "#radix-_R_falt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a30ebbe4046932f42b5cdd8caa2dd7dc",
+            "path": [],
+            "selector": "#radix-_R_e6lt5esnel5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a68212cf363d17327463d7ca3fb7d377",
+            "path": [],
+            "selector": "#radix-_R_ealt5esnel5ritmlb_"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/aria-allowed-attr",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "c40751e0252a1ee8ac34d461bb25c57e",
+        "file": "src/app/(main)/dashboard/layout.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "223a0ba32c231598acebf4eb14a30777",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "73ac26e161ebe60babb93403231470be",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "e5df570129b3446df51d4c11f073efc9",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5890c256361949f210e85b9a07ec6455",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "31e50e1bd27cd113304381d65a492905",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "889d6790b25742dcdd1c060b75562efb",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "330442fefc9ff08e8080639f43f388a3",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9c2c4f343be4fcd7e7343bdaf83f8db0",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "32d944e9e37a78bfe7bd28261797277b",
+            "path": [],
+            "selector": "#radix-_R_1pl5ritmlb_"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/aria-progressbar-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "b18b788894cf95da0a4b1aaaaba1778f",
+        "file": "src/app/(main)/dashboard/crm/_components/pipeline-activity.tsx",
+        "openingTag": "<div className=\"flex flex-col gap-2 pt-0.5\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "712de135b51fd65c163a8d9796fd51fc",
+            "path": [],
+            "selector": ".bg-chart-2\\/12"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/aria-required-children",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "c9013cfef4a9a85ea38a6fde242d1621",
+        "file": "src/components/ui/item.tsx",
+        "openingTag": "<div role=\"list\" data-slot=\"item-group\" className={cn( \"group/item-group flex w-full flex-col gap-4 has-data-[size=sm]:gap-2.5 has-data-[size=xs]:gap-2\", className )} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b460cf755a0ce4bf765263a54defb606",
+            "path": [],
+            "selector": ".group\\/item-group"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/aria-valid-attr-value",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "e291e6818c4cbd3301c58856fa1e11af",
+        "file": "src/app/(main)/dashboard/invoice/_components/invoice-form.tsx",
+        "openingTag": "<div className=\"bg-card flex flex-col gap-4 rounded-xl border p-4\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ac6ecba57ef7653077e25733c5524593",
+            "path": [],
+            "selector": "#radix-_R_1d5esnel5ritmlb_-trigger-invoice"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/aria-valid-attr-value",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "ad158148290caec93233edb72c65e1fb",
+        "file": "src/app/(main)/dashboard/users/_components/users.tsx",
+        "openingTag": "<div className=\"flex items-center justify-between gap-3 px-4\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ccf61d3b3fe5bbcf1b5d0a01404a7be9",
+            "path": [],
+            "selector": "#radix-_R_2l5esnel5ritmlb_-trigger-list"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "e496e2d1ae16664076711c8b8b387e14",
+        "file": "src/app/(main)/dashboard/analytics/_components/analytics-toolbar.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6e1db8a0d02087153a1df75370cef18d",
+            "path": [],
+            "selector": ".border-input"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "e3be2d03b3741e9884856caed5caff3e",
+        "file": "src/app/(main)/dashboard/ecommerce/_components/recent-orders.tsx",
+        "openingTag": "<div className=\"flex items-center justify-between px-4\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0f56b2c2b73414e5987c08a425f9d715",
+            "path": [],
+            "selector": ".px-4.justify-between.items-center:nth-child(1) > .dark\\:border-input.bg-background.dark\\:hover\\:bg-input\\/50"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "ff3ecc87d55fcd919e6976ba4a0c4d55",
+        "file": "src/app/(main)/dashboard/ecommerce/page.tsx",
+        "openingTag": "<div className=\"flex flex-wrap items-end justify-end gap-2 lg:w-fit\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "abbee0f4618e808a669ba06f8bbbb521",
+            "path": [],
+            "selector": "#ecommerce-period"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "bf61c23d81a9aa6bbcc3723979d43100",
+            "path": [],
+            "selector": "#ecommerce-channel"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "faaf1ec6b6d89ffddcc06a98ec00e628",
+            "path": [],
+            "selector": ".items-end > .dark\\:border-input.bg-background.dark\\:hover\\:bg-input\\/50"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "8e7ae8048f4c93d6ab963cbbed5296f6",
+        "file": "src/app/(main)/dashboard/finance/_components/quick-actions.tsx",
+        "openingTag": "<div key={shortcut.id} className=\"flex flex-col items-center gap-2.5\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "21879eda3ffc0262cd95dc2ae9535706",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(3) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4b933ba77d57db2fc488f0422dc9e2ea",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(2) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "562c6d7a9f74a9a31275f08d95958237",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(5) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "aae84ef0c1f2dbb788953dd07d253e7b",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(1) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f7efd591aaeb481fdd985c9c1d6a00d6",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(7) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fb04f80cdcaba3798c2a8f3aa88ec640",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(6) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fd5fdb59be3c474cbbdc0a722bf21ca0",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(4) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fef5f8634df2e31a82a2fe4d197467af",
+            "path": [],
+            "selector": ".gap-2\\.5.flex-col.items-center:nth-child(8) > .size-12.has-data-\\[icon\\=inline-end\\]\\:pr-2.has-data-\\[icon\\=inline-start\\]\\:pl-2"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "20a0af1c6fcd6e1abb9ace269bdee6cb",
+        "file": "src/app/(main)/dashboard/layout.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "891194c0533b19fe2c74db2539b5778a",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "847a525c1ced4f68b2769b8d45630f13",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "e767ed1160094564532abf59946fcfe6",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f9ac1aba36773b057117b148afa45b20",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "eb97a215b95239effb6475f821ded056",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5664df640916f46bd8189d7b1f11ce48",
+            "path": [],
+            "selector": ".hover\\:bg-primary\\/80[data-slot=\"popover-trigger\"][data-size=\"icon\"]"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "49cfd236967ed576fe893f49053efc7f",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9e24d769e05e408843078d6504254a7d",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d35013faa2f2a1198dde0235a6573b36",
+            "path": [],
+            "selector": "button[data-slot=\"popover-trigger\"]"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "912ff58a2f45054529b2c03221458ade",
+        "file": "src/app/(main)/dashboard/tasks/_components/tasks.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a6f6b5d39dc0127693ae355c147156ba",
+            "path": [],
+            "selector": ".py-2"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "34edb6a8a1916346ee86753433e27920",
+        "file": "src/app/(main)/dashboard/users/_components/users-table.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8177a86ae90136860b558332836556db",
+            "path": [],
+            "selector": "#users-rows-per-page"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "4c729aa31ef36eb5a138f868bfc5368e",
+        "file": "src/app/(main)/dashboard/users/_components/users.tsx",
+        "openingTag": "<div className=\"flex flex-wrap items-center justify-between gap-3 px-4\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b51497490595d01da4d4f1f1ca6529a9",
+            "path": [],
+            "selector": ".flex-wrap.px-4.justify-between > .py-2.pl-2\\.5.data-placeholder\\:text-muted-foreground"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "ac31b7d06c6ae1101bda26b5b1b28b5e",
+        "file": "src/app/(main)/dashboard/users/_components/users.tsx",
+        "openingTag": "<div className=\"flex flex-wrap items-center gap-3\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3f8a9cb909797c76e4e1bbe15653eb6b",
+            "path": [],
+            "selector": ".flex-wrap.px-4.justify-between > .flex-wrap.gap-3.items-center > .py-2.pl-2\\.5.data-placeholder\\:text-muted-foreground:nth-child(2)"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8c0f422bb959c608a76126565fc4972a",
+            "path": [],
+            "selector": ".py-2.pl-2\\.5.data-placeholder\\:text-muted-foreground:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c9ac91743beab6635fae8c741808fd8b",
+            "path": [],
+            "selector": ".py-2.pl-2\\.5.data-placeholder\\:text-muted-foreground:nth-child(3)"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "7d2814fdbcf1d90f2c8ca4c9cba1a91e",
+        "file": "src/app/(main)/mail/_components/mail-inbox.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "43a7559b9a76d074a018ed1b67f5f6b2",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5eb82e2b15a355beb642226d45e041f7",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(3)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6f9d1d328cfa3d9a2ab846b662670c9b",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1634d5214f7408165161bc6a3a865483",
+            "path": [],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7518d6b4cd9947b54552f41f6a3dcc63",
+            "path": [],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(1)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a6919e80045d8228d7246c8ca307f3b9",
+            "path": [],
+            "selector": ".size-7[data-slot=\"button\"][data-size=\"icon-sm\"]:nth-child(3)"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "e8ae334b9e571d6c8d68f74103c1a62d",
+        "file": "src/components/ui/card.tsx",
+        "openingTag": "<div data-slot=\"card-action\" className={cn( \"col-start-2 row-span-2 row-start-1 self-start justify-self-end\", className )} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "bedba15d847037f13d318b5e2faa41b5",
+            "path": [],
+            "selector": ".py-2"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "58874384026584d9b245732ebb15b0ab",
+            "path": [],
+            "selector": ".w-28"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ef7ba7373fc33a9942425d4524c4c18b",
+            "path": [],
+            "selector": ".w-32"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7f7b3f0f3e71490f68da6a42555993af",
+            "path": [],
+            "selector": ".dark\\:border-input.bg-background.dark\\:hover\\:bg-input\\/50:nth-child(3)"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "56e80d068ab467983b2a34ee09027ba4",
+            "path": [],
+            "selector": ".w-36"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "67536855cd78d31a4d2d9b6540c782a4",
+            "path": [],
+            "selector": ".w-28"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "648f0a6adf6607e1fe66db8a2ca8caac",
+        "file": "src/components/ui/field.tsx",
+        "openingTag": "<div role=\"group\" data-slot=\"field\" data-orientation={orientation} className={cn(fieldVariants({ orientation }), className)} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "247231d40c6ea008fbf700c44d029604",
+            "path": [],
+            "selector": ".grid-cols-\\[1fr_112px\\] > .group\\/field.data-\\[invalid\\=true\\]\\:text-destructive.\\*\\:w-full:nth-child(1) > .data-\\[size\\=default\\]\\:h-8.h-10.py-2"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "71120c2905701bd966766614feac785e",
+            "path": [],
+            "selector": ".lg\\:grid-cols-\\[1fr_1\\.1fr\\] > .group\\/field.data-\\[invalid\\=true\\]\\:text-destructive.\\*\\:w-full > .data-\\[size\\=default\\]\\:h-8.h-10.py-2"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fd6899c1c2f6b096351645b0b4c8bf08",
+            "path": [],
+            "selector": ".data-\\[size\\=default\\]\\:h-auto"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/button-name",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "5a4c18efe77a5d113950305157607a3d",
+        "file": "src/components/ui/input-group.tsx",
+        "openingTag": "<div role=\"group\" data-slot=\"input-group-addon\" data-align={align} className={cn(inputGroupAddonVariants({ align }), className)} onClick={(e) => { if ((e.target as HTMLElement).closest(\"button\")) { return } e.currentTarget.parentElement?.querySelector(\"input\")?.focus() }} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0b6c75ff3bc4d4513918fa356809b02e",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1cde61ac6fd0269a44764b62cee298cb",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(3)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9f4919b6ff5ed3f033f8929cfdb8bc9a",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3be9d6677c98aec082b7db89d338b029",
+            "path": [],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(3)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "61c590ff9814e5c544265e3892e25cd5",
+            "path": [],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(1)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7f56265fd26d454a87793b0abea22983",
+            "path": [],
+            "selector": ".rounded-\\[calc\\(var\\(--radius\\)-3px\\)\\].px-1\\.5.\\[\\&\\>svg\\:not\\(\\[class\\*\\=\\'size-\\'\\]\\)\\]\\:size-3\\.5:nth-child(2)"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "0d1e7c39507f994e4bb6eb9879e217e1",
+        "file": "src/app/(main)/auth/login/page.tsx",
+        "openingTag": "<div className=\"space-y-4\">"
+      },
+      "pages": [
+        {
+          "route": "/auth/login",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4bbc5bd2252f339f8e096867a9b229e6",
+            "path": [],
+            "selector": ".bg-secondary"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "20a2c93dac5e1f77f366f58a934eafc3",
+        "file": "src/app/(main)/dashboard/analytics/_components/analytics-kpi-strip.tsx",
+        "openingTag": "<div className=\"flex items-center justify-between gap-4\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "2452d630d6397636a61b973b0557a474",
+            "path": [],
+            "selector": ".gap-\\(--card-spacing\\).group\\/card.py-\\(--card-spacing\\):nth-child(5) > .px-\\(--card-spacing\\).gap-4[data-slot=\"card-content\"] > .justify-between.gap-4.items-center > .bg-destructive\\/10.text-destructive.group\\/badge"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d91acb924a1f0739d458cac8e40bfe03",
+            "path": [],
+            "selector": ".gap-\\(--card-spacing\\).group\\/card.py-\\(--card-spacing\\):nth-child(3) > .px-\\(--card-spacing\\).gap-4[data-slot=\"card-content\"] > .justify-between.gap-4.items-center > .bg-destructive\\/10.text-destructive.group\\/badge"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "850456d2593b5fc7c4dce2ad3cc9453d",
+        "file": "src/app/(main)/dashboard/crm/_components/kpi-cards.tsx",
+        "openingTag": "<div className=\"flex items-center gap-3\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "59c634b9078de1533aff3a5a1586e849",
+            "path": [],
+            "selector": ".border-destructive\\/20"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "134bae6409126e4831bbad2d06957dc2",
+        "file": "src/app/(main)/dashboard/crm/_components/task-reminders.tsx",
+        "openingTag": "<div className=\"text-primary-foreground/75 truncate text-[10px]\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "54d33068c362a9a06f783129d5eb7634",
+            "path": [],
+            "selector": ".text-primary-foreground\\/75"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "5a80cfdd496e4182794e0ec3aeaea3cb",
+        "file": "src/app/(main)/dashboard/ecommerce/_components/kpi-strip.tsx",
+        "openingTag": "<span className=\"text-destructive\">",
+        "occurrences": 2
+      },
+      "pages": [
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "09372157395dab9433b84551ac7ffe5f",
+            "path": [],
+            "selector": ".rounded-none.border-0.ring-0:nth-child(4) > .px-\\(--card-spacing\\)[data-slot=\"card-content\"] > .text-sm > .text-destructive"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8f50276eff587ed26042aa0566e0d0f7",
+            "path": [],
+            "selector": ".md\\:border-b-0 > .px-\\(--card-spacing\\)[data-slot=\"card-content\"] > .text-sm > .text-destructive"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "8aef2ebbcf6602293e40f42de939165f",
+        "file": "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/columns.tsx",
+        "openingTag": "<div className=\"flex items-center gap-2\">"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4a266048bb09379b6473b54b5514a446",
+            "path": [],
+            "selector": "tr:nth-child(5) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4e7939353560d6637c5fc74223b6da01",
+            "path": [],
+            "selector": "tr:nth-child(10) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "86fd133854ba9668a832bbb4f82f5a29",
+            "path": [],
+            "selector": "tr:nth-child(10) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20:nth-child(2)"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ac161d4d96c8318d51f46fb20502990f",
+            "path": [],
+            "selector": "tr:nth-child(3) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "cedf2a718d2085968cd64822ecdf26c9",
+            "path": [],
+            "selector": "tr:nth-child(9) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d8c4a16760f5c099356bea0edb7d5d27",
+            "path": [],
+            "selector": "tr:nth-child(5) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20:nth-child(2)"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "dafc8fc734d6c6061292db1915957234",
+            "path": [],
+            "selector": "tr:nth-child(7) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ec40c5bc590228abaed863dcabff16fc",
+            "path": [],
+            "selector": "tr:nth-child(1) > td:nth-child(4) > .gap-2.items-center.flex > .bg-destructive\\/10.focus-visible\\:ring-destructive\\/20.dark\\:bg-destructive\\/20"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "f292245bd2d780761ac08b4c260f8c4f",
+        "file": "src/app/(main)/dashboard/finance/_components/cash-accounts.tsx",
+        "openingTag": "<span className=\"text-[9px] font-bold tracking-widest text-green-500 uppercase\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9ac5979458db2d530d4e025ed418dfb5",
+            "path": [],
+            "selector": ".text-\\[9px\\]"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "b006c6065d6ac105ddd8cfc9f00beb2e",
+        "file": "src/app/(main)/mail/_components/mail-view.tsx",
+        "openingTag": "<span className=\"font-normal\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "458fc123dc5197d3466308fc1153656a",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(3) > .font-normal:nth-child(2)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "60a45a8dd54295077b935082746f093b",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(2) > .font-normal:nth-child(2)"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f851d0106cc949c97df4d4a0f41661be",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(1) > .font-normal:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "206bcf5359c9aad873ec0cdd694cf0ae",
+            "path": [],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(3) > .font-normal:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6f030ff5405b3a65b334ce0e4686c300",
+            "path": [],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(2) > .font-normal:nth-child(2)"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b6c0a4dce8671527bb66eaeed1e7887e",
+            "path": [],
+            "selector": ".bg-secondary.text-secondary-foreground.hover\\:bg-\\[color-mix\\(in_oklch\\,var\\(--secondary\\)\\,var\\(--foreground\\)_5\\%\\)\\]:nth-child(1) > .font-normal:nth-child(2)"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "a6b1550d568106cbf530f64803c8c25a",
+        "file": "src/components/ui/card.tsx",
+        "openingTag": "<div data-slot=\"card-content\" className={cn(\"px-(--card-spacing)\", className)} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d8c3297d370a53881aa67f9e97ca2de6",
+            "path": [],
+            "selector": ".focus-visible\\:ring-destructive\\/20"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "5f70aa07bcea8030c9f4ad216a39e97f",
+        "file": "src/components/ui/pagination.tsx",
+        "openingTag": "<span className=\"hidden sm:block\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0c4c8ecc419ba6e56315bdb718830d42",
+            "path": [],
+            "selector": ".pl-1\\.5\\! > .sm\\:block.hidden"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1d5392bb23a11e29fc44f79ba1c31499",
+            "path": [],
+            "selector": ".pl-1\\.5\\! > .sm\\:block.hidden"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/color-contrast",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "6ef5fb08742fd2d6978fb65a48eaa1aa",
+        "file": "src/components/ui/table.tsx",
+        "openingTag": "<td data-slot=\"table-cell\" className={cn( \"p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0\", className )} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "275693c2331914a2e6f24e7c67554152",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-muted\\/20:nth-child(1) > td:nth-child(4) > .border-amber-500\\/20.bg-amber-500\\/10.text-amber-700"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "46ea864fddb3272d2aeaed83fdb5734d",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-muted\\/20:nth-child(7) > td:nth-child(4) > .border-green-500\\/20.bg-green-500\\/10.text-green-700"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "55f5018dc53a63d68e9da8de467e29f3",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-muted\\/20:nth-child(6) > td:nth-child(4) > .border-green-500\\/20.bg-green-500\\/10.text-green-700"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "762ab9ffb9a908136b0a20de558d1b03",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-muted\\/20:nth-child(10) > td:nth-child(4) > .border-amber-500\\/20.bg-amber-500\\/10.text-amber-700"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a9549bda41c3fb9bfd1a0067f8b75bae",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-muted\\/20:nth-child(8) > td:nth-child(4) > .border-amber-500\\/20.bg-amber-500\\/10.text-amber-700"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "27c58048dd3944d7072e1a0c19225cf2",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(10) > td:nth-child(5) > .border-amber-500\\/20.bg-amber-500\\/10.text-amber-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3d05f4c1f5dbdb9aafd06b5ddf00677b",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(3) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "479ed42e3e0b7844e41de4aaee21f037",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(1) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "80d2058950a676707f693c9a18dbf883",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(2) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8b5fa430c3bf40646b09010cecf8a335",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(9) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b0ff98f73bf7c1d1f69a79d5964f43a0",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(5) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "e6deaf58dd8dd2273d8695c775ed23d4",
+            "path": [],
+            "selector": ".border-orange-500\\/20"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f35b1f21b92b7d91ca7ab019bd202aae",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(6) > td:nth-child(5) > .border-amber-500\\/20.bg-amber-500\\/10.text-amber-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f7685b914406b50e41b6894c3e71e3b0",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(4) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fae049cab1eb93263137c896a5984aff",
+            "path": [],
+            "selector": ".border-border\\/60.hover\\:bg-white\\/2\\.5:nth-child(7) > td:nth-child(5) > .border-emerald-500\\/20.bg-emerald-500\\/10.text-emerald-600"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/empty-table-header",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "7f86d93061cd16f8765535784feab56a",
+        "file": "src/components/ui/table.tsx",
+        "openingTag": "<th data-slot=\"table-head\" className={cn( \"h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&:has([role=checkbox])]:pr-0\", className )} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4645b872715901d8a58f982e4bcc84e7",
+            "path": [],
+            "selector": "th:nth-child(1)"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6f06c41edec1a5c903e520dcd2332b87",
+            "path": [],
+            "selector": "th:nth-child(6)"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/label-content-name-mismatch",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "9026d035af1d926c29959aa2323e37ea",
+        "file": "src/components/ui/pagination.tsx",
+        "openingTag": "<a aria-current={isActive ? \"page\" : undefined} data-slot=\"pagination-link\" data-active={isActive} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fef8c897bb1c8537a2a5f0d11ba4059f",
+            "path": [],
+            "selector": ".pl-1\\.5\\!"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/landmark-one-main",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "a584e38f9ca9afd63e790b58bb6e7a37",
+        "file": "src/app/layout.tsx",
+        "openingTag": "<html lang=\"en\" data-theme-mode={theme_mode} data-theme-preset={theme_preset} data-content-layout={content_layout} data-navbar-style={navbar_style} data-sidebar-variant={sidebar_variant} data-sidebar-collapsible={sidebar_collapsible} data-font={font} suppressHydrationWarning >",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "af4c19b499c6890f7e7c2ec3775965bd",
+            "path": [],
+            "selector": "html"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/landmark-unique",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "a55f543486ba99b600807412236f1594",
+        "file": "src/app/layout.tsx",
+        "openingTag": "<body className={`${fontVars} min-h-screen antialiased`}>"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "78478145ca2fa56f4450fc168bda0259",
+            "path": [
+              {
+                "selector": "iframe",
+                "into": "frame"
+              }
+            ],
+            "selector": "section[aria-label=\"Notifications alt+T\"]"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/page-has-heading-one",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "330a97bdc0c84fd81e237827594ef82b",
+        "file": "src/app/layout.tsx",
+        "openingTag": "<html lang=\"en\" data-theme-mode={theme_mode} data-theme-preset={theme_preset} data-content-layout={content_layout} data-navbar-style={navbar_style} data-sidebar-variant={sidebar_variant} data-sidebar-collapsible={sidebar_collapsible} data-font={font} suppressHydrationWarning >",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9ef4568b9d2868b6d00775cd88065ba8",
+            "path": [],
+            "selector": "html"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7eb91969289352c375fc29727dc75cb5",
+            "path": [],
+            "selector": "html"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3749ee16594bc816c87932672ad0a1f7",
+            "path": [],
+            "selector": "html"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3653fa5bbe94e926f746feabac854164",
+            "path": [],
+            "selector": "html"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "ddf441550c813517b200eb66bcc7ef59",
+        "file": "src/app/(main)/dashboard/_components/sidebar/app-sidebar.tsx",
+        "openingTag": "<span className=\"text-base font-semibold\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f9a0fdac1b2ed50e9df160e9aaf7106e",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "33b28c46cef321da715e656a165ff769",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "078361bceb173c0c56c8c11ac27cdbf7",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "129e0836d3d29ee457667c1aa24cd8b5",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c2497945b94940a5a94ae26e913f34af",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "55cf3602ea7d927194206756269fdc38",
+            "path": [],
+            "selector": ".text-base.font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "07220199e4d21ce2a46f38b0033617cc",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "60977ccb0c6a1b8921d8bbc052baa354",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "19a66082435507f9497b619da3a8d995",
+            "path": [],
+            "selector": ".font-semibold"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "41144aec47801a3004455edb70842e70",
+        "file": "src/app/(main)/dashboard/_components/sidebar/nav-main.tsx",
+        "openingTag": "<span>",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "05cb04ca837ba16c9ea3e17d21340656",
+            "path": [],
+            "selector": "a[data-active=\"true\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0bded86a8db164a727ba34c1d528dc02",
+            "path": [],
+            "selector": "a[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "35fe595952d56984ed46b1bcefd1d26a",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4b7fbf7e73ed6f70c4a11bda0e1981f5",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7005102bec27b66d5643496429350c61",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "79588dbd13f8495c45ba95ea0f5c2a9a",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9fedf098402e404f30b772508d8d3e58",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c2cdb17942b0b0565698d2f870fe7242",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ce004a6cc727028b0465d739dd37d430",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f5df28f386abb56e70dea6a9f00d753a",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul > li:nth-child(1) > a[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "10bdc4d7205e1208a97da8c6e278c06e",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1ef5f579a1451465a5b55775b76902cc",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "589408fd3f9835e1a2fce0c8ab8018b2",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7038af3cc7e463779ee7283ec8a40f21",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "77d19997878a225b563b793c4dfff171",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9532608e1ecf4cd960a9a78fed41fddf",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "969ada182063ffa6303d265f22f179dd",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:p-2\\![data-active=\"true\"][href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c131f66065cd4c4a5cb7b0b91b656fd9",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ea5d1a0b7c0c52243f84ef3fd07a14fe",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f1a8393a698cd7c7874bd30c48562751",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul[data-slot=\"sidebar-menu\"][data-sidebar=\"menu\"] > .group\\/menu-item[data-slot=\"sidebar-menu-item\"][data-sidebar=\"menu-item\"]:nth-child(1) > .group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3f2dea5413a7f3f179764b8157f14475",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4c5ae82b954fc76170cf8992eec215d8",
+            "path": [],
+            "selector": "a[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "52bd48a10cae87bb2da913ed8dc66416",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5e1750e8a93f5b9794d61bb6b67af143",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "71ca4771069b19c871942871c5e8657c",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "725fa863a5eaeccaa716c225f4b52c85",
+            "path": [],
+            "selector": "a[data-active=\"true\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7f6737d3db9c9eb525b2f5709332ca7e",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8c37aeeafb23e594b9631b89a2facac2",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a3bf93d441eb7f1a61372a1108fa0438",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "bbb7b905e05eec8042a9dc77d475204b",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "14315b060868979757539c6154364b1c",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "691cd131498542f6db5510998244a81f",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7b8f58b1f14332785e17345eba87bfa4",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "833480681eb629db78878a4b1f4230b9",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8c7dc2ff6498366f75b4828c7b477e48",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b22beb21085395170165425676f7ddf6",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "bc4e745792916ab1e6edf6d4d4708b83",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ccc178e4481e5b6a0b73aa3acd81571e",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ee818e3bed2d972a470bb19dbb504e92",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f616ff7ffcb85ae1f77bab1e524405a0",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul[data-slot=\"sidebar-menu\"][data-sidebar=\"menu\"] > .group\\/menu-item[data-slot=\"sidebar-menu-item\"][data-sidebar=\"menu-item\"]:nth-child(1) > .group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "16d2dff1a68c3bb9f9895794b2da127b",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "64f17394dbca16e8f54822e5e37e893e",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8e49ba3a19d91954d135c2ae192aa4d4",
+            "path": [],
+            "selector": "a[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "958f20c9efccd3c6428b7c4595aa1108",
+            "path": [],
+            "selector": "a[data-active=\"true\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "959d838be68cc86f339a0c29bf5c50a3",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a09de8dd26a3b57e08fe319da4a34876",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a75169c261b7789318b8f47c6964503e",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b7b2ae29215da6e52d6ec60e24a8725f",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "cf40474f3fc5a80a86af2b92b496035f",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul > li:nth-child(1) > a[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d449dee39851bf5e235f8df8f4d3348d",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "31185cc17d4da0456e40acfeb70e724e",
+            "path": [],
+            "selector": "a[data-active=\"true\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "57ef1ba33b76da0aa5559efe24c5b69e",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul > li:nth-child(1) > a[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5b67286dc8bd8932c9845e707d52d9f4",
+            "path": [],
+            "selector": "a[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7c68658859b5008d7d3f36a3634cfbbb",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "909e7a1b7a475273f49d648523ab8e6a",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9f9a326b16800fad2eac313304c4df2a",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c27a481db9cedc08efa24b5b317ac638",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d7a4a5a9162ec17f32145893b10f5fce",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fa37852182d403ae0de29cc0ff18e448",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "fe6862c094d5b835175ee61eb1ca430d",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "061df77d314066e9c4ae9854ee0e2436",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul > li:nth-child(1) > .group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4f94348bc252e938a5791bf2abb17bba",
+            "path": [],
+            "selector": "a[data-active=\"true\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "934e983b524b1dff8c941ac7f93f19c2",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "99ab4d8cf278d6507989cdbdd994a9e9",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a2cddab07bdca1b9ea8af1aa6413837c",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "b5db6e8d9bf05bd4ca21a4eac047a314",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c729f7fce9f623bc25acd4793e661f69",
+            "path": [],
+            "selector": "a[href$=\"login\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "e2abdc7033e4a590a4e7f266cd51b9b7",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "e2b7a884a65ad579903a059b75735de6",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f131b89552c80a67f218cf562af5139c",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "08c70659435112257b1fb8ae4843b228",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "2aee23fcdf4f128a37307a32db5215e2",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "39f180e4bb692fe3a4cbb16cf0ed7078",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3d02f4c37f238ebc56f82cf0df2118af",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "43af24c99d4cbe0f263f89b19e74680e",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "80dee8fb806e007f5d0e11ffabc0e829",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "af559680b8410cbd2143a0023cae245c",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d0bfda15930ba800e4ea6591cdd74b41",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d7bf7b31412fc272b7dd5be7c9150096",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "db79c63b03c827b7a0da757723d9174f",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul[data-slot=\"sidebar-menu\"][data-sidebar=\"menu\"] > .group\\/menu-item[data-slot=\"sidebar-menu-item\"][data-sidebar=\"menu-item\"]:nth-child(1) > .group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"default\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "0a10dcfd3b8504ab8ae4c8ee80973ba9",
+            "path": [],
+            "selector": "a[href$=\"tasks\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1829e1b0171aa182d61018457049a726",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"crm\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3db592a5f4dce4310a7f2448735785ed",
+            "path": [],
+            "selector": "a[href$=\"mail\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "505065d1a9c893cf74b878a3133e0932",
+            "path": [],
+            "selector": "a[href$=\"users\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5c7a1258131c5e9454d01b5a277f89b1",
+            "path": [],
+            "selector": "a[target=\"_blank\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6cba2aba57301b65c134c6923e7125d9",
+            "path": [],
+            "selector": "a[href$=\"invoice\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a7ad54f04a9095da35c56752f7d1e195",
+            "path": [],
+            "selector": "a[href$=\"finance\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ad777387e30be9797da0f7b864354de9",
+            "path": [],
+            "selector": "a[href$=\"analytics\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "cd05a661bc8e175e0a81943d6a74f60c",
+            "path": [],
+            "selector": "a[href$=\"ecommerce\"] > span"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "db2dc261104b98d52ad2764b7764f0ee",
+            "path": [],
+            "selector": ".w-full[data-slot=\"sidebar-group-content\"][data-sidebar=\"group-content\"] > ul[data-slot=\"sidebar-menu\"][data-sidebar=\"menu\"] > .group\\/menu-item[data-slot=\"sidebar-menu-item\"][data-sidebar=\"menu-item\"]:nth-child(1) > .group-data-\\[collapsible\\=icon\\]\\:p-2\\!.active\\:bg-sidebar-accent[href$=\"default\"] > span"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "b1ae703cb209bdfbe721ddcadf06cb84",
+        "file": "src/app/(main)/mail/_components/mail-inbox.tsx",
+        "openingTag": "<h1 className=\"text-xl leading-none font-medium\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "748bce2fce0d7864fbad4706fee6c9a5",
+            "path": [],
+            "selector": "h1"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "6b10e585dbc64a69ca06d5bedfd53e51",
+        "file": "src/app/(main)/mail/_components/mail-list.tsx",
+        "openingTag": "<div className=\"text-muted-foreground mx-3 text-xs\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "70ed8211c329612c1ec38109d2eb16fc",
+            "path": [],
+            "selector": "section:nth-child(2) > .mx-3.text-muted-foreground.text-xs"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "a428daf3d77f51e3183ec4be6b1bbe6c",
+            "path": [],
+            "selector": "section:nth-child(1) > .mx-3.text-muted-foreground.text-xs"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "22f727b0e397d9c2756de99c94af85d8",
+        "file": "src/app/(main)/mail/_components/mail-sidebar.tsx",
+        "openingTag": "<div className=\"flex items-center justify-between\">"
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4cc7aa9ad212b2527b76821ba16c8c6b",
+            "path": [],
+            "selector": ".group\\/toggle-group"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "2728fe03220b99fef261c97a4cd9f42d",
+        "file": "src/app/(main)/mail/_components/mail-sidebar.tsx",
+        "openingTag": "<div className=\"flex flex-col gap-1.5 group-data-[state=collapsed]:hidden\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d0bd762b71204acc9a492ee24027af7d",
+            "path": [],
+            "selector": ".group-data-\\[state\\=collapsed\\]\\:hidden.gap-1\\.5.flex-col"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "5d8d23c0c15217772c2c00e8cf1f343e",
+        "file": "src/app/(main)/mail/_components/mail-view.tsx",
+        "openingTag": "<div className=\"min-h-0 flex-1 scrollbar-none overflow-y-auto text-sm whitespace-pre-wrap\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7fe4870e34d89044304f942f16e50c93",
+            "path": [],
+            "selector": ".scrollbar-none"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "90312305f954005787c27dc30f708041",
+        "file": "src/app/(main)/mail/_components/mail-view.tsx",
+        "openingTag": "<div className=\"flex gap-2\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "622670a02a4140d80b7532e2c9f10c76",
+            "path": [],
+            "selector": ".flex-1.min-h-0.flex-col > .gap-2.flex"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "b481809a94e4957c1f33d8f401ffb74a",
+        "file": "src/app/(main)/mail/_components/mail-view.tsx",
+        "openingTag": "<div className=\"space-y-1.5\">",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "602958cbdefd54920d76e7bf8f9a557a",
+            "path": [],
+            "selector": ".space-y-1\\.5"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "890f17484c84dffb13eb2c55578b1f59",
+        "file": "src/components/ui/card.tsx",
+        "openingTag": "<div data-slot=\"card\" data-size={size} className={cn( \"group/card flex flex-col gap-(--card-spacing) overflow-hidden rounded-xl bg-card py-(--card-spacing) text-sm text-card-foreground ring-1 ring-foreground/10 [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl\", className )} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "44733c4a925ad1b6b8d52e157e0b13ea",
+            "path": [],
+            "selector": ".shadow-none"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "70942ceded03fafa66aabd173fbc4d5b",
+            "path": [],
+            "selector": ".shadow-none"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "72975c2492015c2b277626087ebbdd7c",
+            "path": [],
+            "selector": ".shadow-none"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "c2bc22b7885619633d0d7b9259c7be6c",
+            "path": [],
+            "selector": ".shadow-none"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "897b3876be220415be7a83909c6ecf3c",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:hidden"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "685ada9974597aa88a6493eaec0e5c82",
+            "path": [],
+            "selector": ".group\\/card"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5f9ada97426eb5e3b4d19f3e7bb5e9bc",
+            "path": [],
+            "selector": ".group\\/card"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "22dca16e62fb6045315e5be69790a0c2",
+            "path": [],
+            "selector": ".group\\/card"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "652bbb43201fee5bb5cd240f474ecba3",
+            "path": [],
+            "selector": ".group-data-\\[collapsible\\=icon\\]\\:hidden"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "0721c26c66a050b3a95f34b396b4a9fc",
+        "file": "src/components/ui/input.tsx",
+        "openingTag": "<input type={type} data-slot=\"input\" className={cn( \"h-8 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 py-1 text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-input/50 disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 md:text-sm dark:bg-input/30 dark:disabled:bg-input/80 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40\", className )} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "222d9d29d6a8fc8a9773b3ca0d503eff",
+            "path": [],
+            "selector": "input[placeholder=\"Reply William Smith...\"]"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "83cc5b1493b65374c18763f851df6105",
+            "path": [],
+            "selector": ".text-base"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "call-site",
+        "fingerprint": "f83507acc7b4f4e1552e400ee5e30cab",
+        "file": "src/components/ui/sidebar.tsx",
+        "openingTag": "<div data-slot=\"sidebar-group\" data-sidebar=\"group\" className={cn(\"relative flex w-full min-w-0 flex-col p-2\", className)} {...props} />"
+      },
+      "pages": [
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1070e1b3ed2cf0e8aed2a4978a381693",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "541df53b8010f7df281cc8ce325d846d",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/analytics",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "92489a0f594b944ecae5d9d15fc81653",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "669bf132ddb322665f178e29d7057716",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6bbbc1a30138e3b6dd738c2dab874759",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/crm",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "ad5d121fb9c63aca32bceffffa2e9460",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1ffcf5c8f89cf42864947ef852affeda",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "40dd8b3da534a92a20ab0eb2525d0412",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/default",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8ad3130af92857cf5b670c26814132c7",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "53ac2798bd2f5ed53dbc0409415e335f",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5e68fd4adf4e798b167e3010ffe7440e",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/ecommerce",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "9251366d406c37b2bf28ec142cf54f75",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "1694a953089edf61797b689b479799c8",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "44a77a71f1264b19d0c2ca79bae66073",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/finance",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5cb6142158b151bdef7e66dd8ecc7253",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "00282ad8228ec68e73aeaeabebcb45e4",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "5011bc74acb52016a7d4936907b9677e",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/invoice",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "d85407b11c3c18f09036c95d4c93397e",
+            "path": [],
+            "selector": ".p-2[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "3dad5155e6ae27f42c1e513651961d8e",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .px-2.text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\]"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "777330b660149d1ac60ec0ccbcfc6887",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .px-2.text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\]"
+          }
+        },
+        {
+          "route": "/dashboard/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f73825d530dbee110f1dd110a7c543ce",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .px-2.text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\]"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "7334cc69fc2ba9f2bf36a35412199af7",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "836f5ddba56354a3cc144ec975b7d6f9",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/tasks",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "f95b0ffb02dc1fcadb0e98fa3fcd3d9f",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "6f5bc0156cd940ad4ba5a6a8f11ead29",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8a50849ffa5c1b7bd3570cda82ba1806",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(3) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/dashboard/users",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "957832c25975cf7008c4844729d0abf5",
+            "path": [],
+            "selector": ".flex-col[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(4) > .text-sidebar-foreground\\/70.transition-\\[margin\\,opacity\\].group-data-\\[collapsible\\=icon\\]\\:-mt-8"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4fb62a6945c684b4760dd1611ef305b6",
+            "path": [],
+            "selector": ".text-sidebar-foreground\\/70"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "page",
+      "rule": "axe/region",
+      "source": {
+        "resolution": "element",
+        "fingerprint": "0027c83ca05bcb0f76353566290dcbbe",
+        "file": "src/components/ui/sidebar.tsx",
+        "openingTag": "<div data-slot=\"sidebar-menu-badge\" data-sidebar=\"menu-badge\" className={cn( \"pointer-events-none absolute right-1 flex h-5 min-w-5 items-center justify-center rounded-md px-1 text-xs font-medium text-sidebar-foreground tabular-nums select-none group-data-[collapsible=icon]:hidden peer-hover/menu-button:text-sidebar-accent-foreground peer-data-[size=default]/menu-button:top-1.5 peer-data-[size=lg]/menu-button:top-2.5 peer-data-[size=sm]/menu-button:top-1 peer-data-active/menu-button:text-sidebar-accent-foreground\", className )} {...props} />",
+        "occurrences": 1
+      },
+      "pages": [
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "4f545b86838a64cf00ca59062ba547bd",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(2) > ul > li:nth-child(1) > .pointer-events-none.right-1.h-5"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "78200675f0b27e90d6c593487dac0630",
+            "path": [],
+            "selector": "li:nth-child(2) > .pointer-events-none.right-1.h-5"
+          }
+        },
+        {
+          "route": "/mail",
+          "browser": "chrome",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "element": {
+            "fingerprint": "8925b27b367e3f8e56a1156de6f81fec",
+            "path": [],
+            "selector": ".min-w-0[data-slot=\"sidebar-group\"][data-sidebar=\"group\"]:nth-child(1) > ul > li:nth-child(1) > .pointer-events-none.right-1.h-5"
+          }
+        }
+      ]
+    }
+  ]
+}
