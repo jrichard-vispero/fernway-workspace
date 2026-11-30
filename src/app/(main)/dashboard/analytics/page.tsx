@@ -13,19 +13,15 @@ import { TrafficQuality } from "./_components/traffic-quality";
 import "@/styles/flag-icons/flags.css";
 
 export const metadata: Metadata = {
-  title: "Open Source Analytics Dashboard with shadcn/ui",
-  description:
-    "Explore an open source analytics dashboard with traffic metrics, realtime visitors, page performance, and conversion insights.",
-  alternates: {
-    canonical: "/dashboard/analytics",
-  },
+  title: "Analytics",
+  description: "Website traffic, engagement and conversion for fernway.com.",
 };
 
 export default function Page() {
   return (
     <div className="flex flex-col gap-4">
       <div className="space-y-1">
-        <h1 className="text-3xl tracking-tight">Hello, Aiy</h1>
+        <h1 className="text-3xl tracking-tight">Hello, Dana</h1>
         <p className="text-muted-foreground text-sm">
           Monitor traffic, engagement, and conversion performance in one view.
         </p>

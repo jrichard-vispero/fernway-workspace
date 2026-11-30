@@ -6,10 +6,7 @@ import type { Metadata } from "next";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
-  robots: {
-    index: false,
-    follow: true,
-  },
+  title: "Mail",
 };
 
 export default function Page() {
@@ -17,9 +14,9 @@ export default function Page() {
     <div className="flex h-full flex-col gap-2">
       <div className="flex items-center justify-between gap-3">
         <div className="flex flex-col gap-0.5">
-          <h1 className="text-sm leading-none font-medium">Mail preview</h1>
+          <h1 className="text-sm leading-none font-medium">Mail</h1>
           <p className="text-muted-foreground text-sm">
-            This iframe shows the standalone mail screen. Open it in full screen for a better view.
+            The revenue team's shared inbox. Open it in its own tab for more room.
           </p>
         </div>
         <Button asChild variant="ghost" size="icon-sm">
@@ -29,7 +26,7 @@ export default function Page() {
         </Button>
       </div>
 
-      <iframe src="/mail" title="Mail preview" className="bg-background min-h-0 flex-1 rounded-lg border" />
+      <iframe src="/mail" title="Inbox" className="bg-background min-h-0 flex-1 rounded-lg border" />
     </div>
   );
 }

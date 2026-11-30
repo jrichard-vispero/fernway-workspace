@@ -58,9 +58,9 @@ export function TaskReminders() {
                   </div>
                   <div className="min-w-0">
                     <div className="text-primary-foreground truncate text-xs leading-none font-medium">
-                      Product demo with Tim
+                      Spring line review with Tim
                     </div>
-                    <div className="text-primary-foreground/75 truncate text-[10px]">Weblabs Studio</div>
+                    <div className="text-primary-foreground/75 truncate text-[10px]">Brightwater Home & Garden</div>
                   </div>
                 </div>
               </div>

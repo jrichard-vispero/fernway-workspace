@@ -1,19 +1,19 @@
 export const users = [
   {
     id: "1",
-    name: "Arham Khan",
-    username: "Aarhamkhnz",
-    email: "hello@arhamkhnz.com",
-    avatar: "https://avatars.githubusercontent.com/u/43849669",
-    role: "administrator",
+    name: "Dana Whitfield",
+    username: "dwhitfield",
+    email: "dana.whitfield@fernway.com",
+    avatar: "",
+    role: "Revenue operations",
   },
   {
     id: "2",
-    name: "Ammar Khan",
-    username: "ammarkhnz",
-    email: "hello@ammarkhnz.com",
+    name: "Marcus Bell",
+    username: "mbell",
+    email: "marcus.bell@fernway.com",
     avatar: "",
-    role: "admin",
+    role: "Sales manager",
   },
 ];
 

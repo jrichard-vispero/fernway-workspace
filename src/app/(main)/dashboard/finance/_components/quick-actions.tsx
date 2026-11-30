@@ -1,13 +1,13 @@
 import {
   Banknote,
   ChevronRight,
-  Droplet,
   History,
   Lightbulb,
   MoreHorizontal,
   QrCode,
   SendHorizontal,
   Smartphone,
+  Truck,
 } from "lucide-react";
 
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
@@ -17,20 +17,20 @@ import { Field } from "@/components/ui/field";
 import { InputGroup, InputGroupAddon, InputGroupInput, InputGroupText } from "@/components/ui/input-group";
 
 const contacts = [
-  { id: 1, initials: "AR" },
-  { id: 2, initials: "SC" },
-  { id: 3, initials: "MJ" },
-  { id: 4, initials: "ED" },
+  { id: 1, initials: "KC" },
+  { id: 2, initials: "NL" },
+  { id: 3, initials: "FR" },
+  { id: 4, initials: "MP" },
 ];
 
 const shortcuts = [
-  { id: 1, label: "Scan QR", icon: QrCode },
+  { id: 1, label: "Scan invoice", icon: QrCode },
   { id: 2, label: "Transfer", icon: SendHorizontal },
-  { id: 3, label: "Pay Bills", icon: Banknote },
+  { id: 3, label: "Pay vendor", icon: Banknote },
   { id: 4, label: "History", icon: History },
-  { id: 5, label: "Mobile", icon: Smartphone },
-  { id: 6, label: "Electricity", icon: Lightbulb },
-  { id: 7, label: "Water", icon: Droplet },
+  { id: 5, label: "Telecom", icon: Smartphone },
+  { id: 6, label: "Utilities", icon: Lightbulb },
+  { id: 7, label: "Freight", icon: Truck },
   { id: 8, label: "More", icon: MoreHorizontal },
 ];
 

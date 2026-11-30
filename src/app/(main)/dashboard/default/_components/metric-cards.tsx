@@ -17,13 +17,13 @@ export function MetricCards() {
         </CardHeader>
         <CardContent className="flex flex-col gap-1">
           <div className="flex flex-wrap items-center gap-2">
-            <div className="text-3xl leading-none font-medium tracking-tight tabular-nums">$1,250.00</div>
+            <div className="text-3xl leading-none font-medium tracking-tight tabular-nums">$4.82M</div>
             <Badge>
               <TrendingUp className="size-3" />
               +12.5%
             </Badge>
           </div>
-          <p className="text-muted-foreground text-sm">Visitors for the last 6 months</p>
+          <p className="text-muted-foreground text-sm">All channels, last 6 months</p>
         </CardContent>
       </Card>
 

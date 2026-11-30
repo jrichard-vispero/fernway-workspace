@@ -10,8 +10,8 @@ export function FinanceNotification() {
         <TrendingUp />
       </ItemMedia>
       <ItemContent>
-        <ItemTitle>Credit score updated</ItemTitle>
-        <ItemDescription>Your score increased by 14 points to 782.</ItemDescription>
+        <ItemTitle>Credit line increased</ItemTitle>
+        <ItemDescription>Chase raised the revolving line by $500K to $3M.</ItemDescription>
       </ItemContent>
       <ItemActions>
         <Button size="sm" variant="outline">

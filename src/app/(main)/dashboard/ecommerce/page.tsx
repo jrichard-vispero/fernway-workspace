@@ -15,12 +15,8 @@ import { TopProducts } from "./_components/top-products";
 import { TrafficSources } from "./_components/traffic-sources";
 
 export const metadata: Metadata = {
-  title: "Open Source E-commerce Dashboard with shadcn/ui",
-  description:
-    "Explore an open source e-commerce dashboard with sales metrics, orders, store traffic, inventory, products, and reviews.",
-  alternates: {
-    canonical: "/dashboard/ecommerce",
-  },
+  title: "E-commerce",
+  description: "Fernway Store sales, orders, traffic, inventory and reviews.",
 };
 
 export default function Page() {

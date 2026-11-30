@@ -9,7 +9,7 @@ import { type ChartConfig, ChartContainer, ChartTooltip, ChartTooltipContent } f
 import { Select, SelectContent, SelectGroup, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { formatCurrency } from "@/lib/utils";
 
-type BalanceKey = "investment" | "main" | "reserve" | "savings";
+type BalanceKey = "payouts" | "main" | "reserve" | "payroll";
 
 const balanceData: {
   account: string;
@@ -18,28 +18,28 @@ const balanceData: {
   percentage: number;
 }[] = [
   {
-    account: "Main Wallet",
-    amount: 122_540,
+    account: "Operating account",
+    amount: 2_184_307,
     key: "main",
-    percentage: 52.2,
+    percentage: 50.4,
   },
   {
-    account: "Savings Account",
-    amount: 48_320,
-    key: "savings",
-    percentage: 20.6,
+    account: "Payroll account",
+    amount: 612_400,
+    key: "payroll",
+    percentage: 14.1,
   },
   {
-    account: "Investment Account",
-    amount: 36_780,
-    key: "investment",
-    percentage: 15.7,
+    account: "Merchant payouts",
+    amount: 89_381,
+    key: "payouts",
+    percentage: 2.1,
   },
   {
-    account: "Reserve Account",
-    amount: 27_256,
+    account: "Reserve account",
+    amount: 1_450_000,
     key: "reserve",
-    percentage: 11.5,
+    percentage: 33.4,
   },
 ];
 
@@ -47,27 +47,27 @@ const chartConfig = {
   amount: {
     label: "Balance",
   },
-  investment: {
+  payouts: {
     color: "var(--chart-1)",
-    label: "Investment Account",
+    label: "Merchant payouts",
   },
   main: {
     color: "var(--chart-2)",
-    label: "Main Wallet",
+    label: "Operating account",
   },
   reserve: {
     color: "var(--chart-3)",
-    label: "Reserve Account",
+    label: "Reserve account",
   },
-  savings: {
+  payroll: {
     color: "var(--chart-4)",
-    label: "Savings Account",
+    label: "Payroll account",
   },
 } satisfies ChartConfig;
 
 const currencies = {
   EUR: {
-    label: "Euro Balance",
+    label: "EUR Balance",
   },
   GBP: {
     label: "GBP Balance",
@@ -97,7 +97,7 @@ export function BalanceDistributionCard() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="font-normal">Account Allocation</CardTitle>
+        <CardTitle className="font-normal">Cash by Account</CardTitle>
         <CardAction>
           <Select onValueChange={(value) => setCurrency(value as Currency)} value={currency}>
             <SelectTrigger className="w-36" size="sm">

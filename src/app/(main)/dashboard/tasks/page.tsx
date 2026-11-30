@@ -4,12 +4,8 @@ import { tasks } from "./_components/data";
 import { Tasks } from "./_components/tasks";
 
 export const metadata: Metadata = {
-  title: "Open Source Task Manager with shadcn/ui",
-  description:
-    "Explore an open source task manager for searching, filtering, organizing, and tracking work in one place.",
-  alternates: {
-    canonical: "/dashboard/tasks",
-  },
+  title: "Tasks",
+  description: "The revenue team's tasks and follow-ups.",
 };
 
 export default function Page() {
@@ -17,7 +13,7 @@ export default function Page() {
     <div className="flex flex-col gap-4">
       <div>
         <h2 className="text-3xl tracking-tight">Welcome back!</h2>
-        <p className="text-muted-foreground">Here's a list of your tasks for this month!</p>
+        <p className="text-muted-foreground">Here's what the revenue team has on this month.</p>
       </div>
       <Tasks data={tasks} />
     </div>

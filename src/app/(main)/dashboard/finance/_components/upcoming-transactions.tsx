@@ -2,7 +2,7 @@
 
 import { addDays, format, set } from "date-fns";
 import { ChevronRight, Zap } from "lucide-react";
-import { siClaude, siLinear, siResend } from "simple-icons";
+import { siGusto, siShopify, siUps } from "simple-icons";
 
 import { SimpleIcon } from "@/components/simple-icon";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -11,21 +11,21 @@ import { Item, ItemActions, ItemContent, ItemDescription, ItemGroup, ItemMedia, 
 const transactions = [
   {
     id: 1,
-    title: "Claude Pro Subscription",
+    title: "Shopify Plus Subscription",
     date: format(set(addDays(new Date(), 2), { hours: 14, minutes: 45 }), "hh.mm a '•' MMMM dd, yyyy"),
-    icon: siClaude,
+    icon: siShopify,
   },
   {
     id: 2,
-    title: "Resend Pro Team",
+    title: "Gusto Payroll Fees",
     date: format(set(addDays(new Date(), 4), { hours: 7, minutes: 0 }), "hh.mm a '•' MMMM dd, yyyy"),
-    icon: siResend,
+    icon: siGusto,
   },
   {
     id: 3,
-    title: "Linear Plus Plan",
+    title: "UPS Freight Invoice",
     date: format(set(addDays(new Date(), 10), { hours: 7, minutes: 0 }), "hh.mm a '•' MMMM dd, yyyy"),
-    icon: siLinear,
+    icon: siUps,
   },
 ];
 
@@ -39,17 +39,17 @@ export function UpcomingTransactions() {
         <div className="flex flex-col gap-3">
           <div className="flex flex-col gap-1">
             <h2 className="flex items-baseline text-3xl leading-none tracking-tight">
-              <span className="font-normal">$1,245</span>
+              <span className="font-normal">$38,415</span>
               <span className="text-muted-foreground text-xl">.00</span>
             </h2>
             <p className="text-muted-foreground text-sm leading-none">
-              You have <span className="text-foreground font-medium">3</span> bills due this month
+              Fernway has <span className="text-foreground font-medium">3</span> bills due in the next two weeks
             </p>
           </div>
           <div className="border-border bg-muted/70 flex w-max items-center gap-2 rounded-md border px-2 py-1.5 text-sm">
             <Zap className="fill-primary text-primary size-4" />
             <span className="text-muted-foreground">
-              Autopay will process <span className="text-foreground font-medium">$145.00</span> today
+              Autopay will process <span className="text-foreground font-medium">$2,318.40</span> today
             </span>
           </div>
         </div>
