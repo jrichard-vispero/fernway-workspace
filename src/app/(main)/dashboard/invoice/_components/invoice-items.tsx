@@ -51,6 +51,7 @@ export function InvoiceItems() {
         <h2 className="font-medium tracking-tight">Invoice Items</h2>
         <div className="flex items-center gap-2">
           <select
+            aria-label="Catalog item"
             className="border-input h-7 rounded-md border bg-transparent px-2 text-sm"
             value={catalogIndex}
             onChange={(event) => setCatalogIndex(event.target.value)}
@@ -61,7 +62,13 @@ export function InvoiceItems() {
               </option>
             ))}
           </select>
-          <Button type="button" variant="outline" size="icon-sm" onClick={handleAddCatalogItem}>
+          <Button
+            type="button"
+            variant="outline"
+            size="icon-sm"
+            aria-label="Add catalog item"
+            onClick={handleAddCatalogItem}
+          >
             <PackagePlus />
           </Button>
           <Button type="button" variant="ghost" size="sm" onClick={handleAddItem}>
