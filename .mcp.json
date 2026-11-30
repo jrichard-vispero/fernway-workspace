@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "cora": {
+      "command": "npx",
+      "args": ["--yes", "--prefer-offline", "--audit=false", "@vispero/cora-mcp"],
+      "env": {
+        "CORA_TOKEN": "${CORA_TOKEN:-}",
+        "XDG_CONFIG_HOME": "${XDG_CONFIG_HOME:-}",
+        "HTTPS_PROXY": "${HTTPS_PROXY:-}",
+        "https_proxy": "${https_proxy:-}",
+        "HTTP_PROXY": "${HTTP_PROXY:-}",
+        "http_proxy": "${http_proxy:-}",
+        "NO_PROXY": "${NO_PROXY:-}",
+        "no_proxy": "${no_proxy:-}",
+        "NODE_EXTRA_CA_CERTS": "${NODE_EXTRA_CA_CERTS:-}",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "${NODE_TLS_REJECT_UNAUTHORIZED:-}",
+        "DISPLAY": "${DISPLAY:-}",
+        "SSH_CONNECTION": "${SSH_CONNECTION:-}",
+        "SSH_CLIENT": "${SSH_CLIENT:-}",
+        "SSH_TTY": "${SSH_TTY:-}"
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+[mcp_servers.cora]
+command = "npx"
+args = [ "--yes", "--prefer-offline", "--audit=false", "@vispero/cora-mcp" ]
+env_vars = [ "CORA_TOKEN", "XDG_CONFIG_HOME", "HTTPS_PROXY", "https_proxy", "HTTP_PROXY", "http_proxy", "NO_PROXY", "no_proxy", "NODE_EXTRA_CA_CERTS", "NODE_TLS_REJECT_UNAUTHORIZED", "DISPLAY", "SSH_CONNECTION", "SSH_CLIENT", "SSH_TTY" ]
+
+[mcp_servers.cora.tools.get_fix_method]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.scan_page]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.list_rules]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.explain_finding]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.get_fix_guidance]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.verify_fix]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.summarize_fixes]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.measure_target_size]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.measure_overflow]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.measure_text_spacing]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.measure_contrast]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_close]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_console_messages]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_emulate_media]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_find]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_handle_dialog]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_network_request]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_network_requests]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_resize]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_snapshot]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_take_screenshot]
+approval_mode = "approve"
+
+[mcp_servers.cora.tools.browser_wait_for]
+approval_mode = "approve"

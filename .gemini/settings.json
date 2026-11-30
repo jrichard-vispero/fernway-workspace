@@ -1,0 +1,5 @@
+{
+  "skills": {
+    "disabled": ["cora-fix", "cora-pause", "cora-resume", "cora-scan"]
+  }
+}

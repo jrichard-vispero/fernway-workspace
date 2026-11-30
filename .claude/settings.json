@@ -1,0 +1,144 @@
+{
+  "hooks": {
+    "UserPromptExpansion": [
+      {
+        "matcher": "^(?:cora-pause|cora-resume)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook user-prompt --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook pre-tool-use --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      },
+      {
+        "matcher": "^(?:mcp__cora__get_fix_method|mcp__cora__scan_page|mcp__cora__scan_url|mcp__cora__list_rules|mcp__cora__explain_finding|mcp__cora__get_fix_guidance|mcp__cora__verify_fix|mcp__cora__summarize_fixes|mcp__cora__measure_focus_order|mcp__cora__measure_hover_focus_content|mcp__cora__measure_target_size|mcp__cora__measure_overflow|mcp__cora__measure_text_spacing|mcp__cora__measure_contrast|mcp__cora__measure_focus_indicator|mcp__cora-fixer__get_fix_method|mcp__cora-fixer__scan_page|mcp__cora-fixer__scan_url|mcp__cora-fixer__list_rules|mcp__cora-fixer__explain_finding|mcp__cora-fixer__get_fix_guidance|mcp__cora-fixer__verify_fix|mcp__cora-fixer__summarize_fixes|mcp__cora-fixer__measure_focus_order|mcp__cora-fixer__measure_hover_focus_content|mcp__cora-fixer__measure_target_size|mcp__cora-fixer__measure_overflow|mcp__cora-fixer__measure_text_spacing|mcp__cora-fixer__measure_contrast|mcp__cora-fixer__measure_focus_indicator|SubagentHandback)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook pre-tool-use --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook post-tool-use --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook stop --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "^cora-a11y-fixer$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook subagent-start --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^cora-a11y-fixer$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook subagent-stop --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ cd \"$CLAUDE_PROJECT_DIR\" && { cd -P .; dir=${PWD%/}; up=; cora=; while :; do if [ -z \"$cora\" ] && [ -x \"$dir/node_modules/.bin/cora\" ]; then cora=${up}node_modules/.bin/cora; [ -z \"$up\" ] && break; fi; if [ -f \"$dir/.git\" ] || [ -e \"$dir/.git/HEAD\" ] || [ -L \"$dir/.git/HEAD\" ]; then break; fi; [ -n \"$dir\" ] || { cora=; break; }; dir=${dir%/*}; dir=${dir%/}; up=../$up; done; if [ -n \"$cora\" ]; then \"$cora\" hook session-end --harness claude; fi; }; } 2>/dev/null || true",
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "mcp__cora__get_fix_method",
+      "mcp__cora__scan_page",
+      "mcp__cora__list_rules",
+      "mcp__cora__explain_finding",
+      "mcp__cora__get_fix_guidance",
+      "mcp__cora__verify_fix",
+      "mcp__cora__summarize_fixes",
+      "mcp__cora__measure_target_size",
+      "mcp__cora__measure_overflow",
+      "mcp__cora__measure_text_spacing",
+      "mcp__cora__measure_contrast",
+      "mcp__cora__browser_close",
+      "mcp__cora__browser_console_messages",
+      "mcp__cora__browser_emulate_media",
+      "mcp__cora__browser_find",
+      "mcp__cora__browser_handle_dialog",
+      "mcp__cora__browser_network_request",
+      "mcp__cora__browser_network_requests",
+      "mcp__cora__browser_resize",
+      "mcp__cora__browser_snapshot",
+      "mcp__cora__browser_take_screenshot",
+      "mcp__cora__browser_wait_for",
+      "mcp__cora-fixer__get_fix_method",
+      "mcp__cora-fixer__scan_page",
+      "mcp__cora-fixer__list_rules",
+      "mcp__cora-fixer__explain_finding",
+      "mcp__cora-fixer__get_fix_guidance",
+      "mcp__cora-fixer__verify_fix",
+      "mcp__cora-fixer__summarize_fixes",
+      "mcp__cora-fixer__measure_target_size",
+      "mcp__cora-fixer__measure_overflow",
+      "mcp__cora-fixer__measure_text_spacing",
+      "mcp__cora-fixer__measure_contrast",
+      "mcp__cora-fixer__browser_close",
+      "mcp__cora-fixer__browser_console_messages",
+      "mcp__cora-fixer__browser_emulate_media",
+      "mcp__cora-fixer__browser_find",
+      "mcp__cora-fixer__browser_handle_dialog",
+      "mcp__cora-fixer__browser_network_request",
+      "mcp__cora-fixer__browser_network_requests",
+      "mcp__cora-fixer__browser_resize",
+      "mcp__cora-fixer__browser_snapshot",
+      "mcp__cora-fixer__browser_take_screenshot",
+      "mcp__cora-fixer__browser_wait_for"
+    ]
+  }
+}

@@ -1,3 +1,5 @@
+import withCora from "@vispero/cora/next";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactCompiler: true,
@@ -18,4 +20,4 @@ const nextConfig = {
   },
 };
 
-export default nextConfig;
+export default withCora(nextConfig);
